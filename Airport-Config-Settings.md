@@ -1,3 +1,7 @@
+## How the plugin is working
+Initially the restrictions per designator are checked. If a designator mets all conditions, it is internally stored. If not, the designator will be ignored. After that the designator with the highest priority is choosen as assigned SID.
+
+## Settings
 rwy <br>
 
 `"rwy": "26L",` `"rwy": "07C,07R",`
@@ -12,7 +16,7 @@ SID has specific altitude or speed restrictions that requires a special phraseol
 
 `"climbvia": true`
 
-> available settings: true | false
+> available settings: true | false (default)
 
 **prio** <br>
 SIDs are assigned based on the priority (1 - 98). If all restrictions are met, the SID with the highest priority will be assigned. SIDs with **prio 99** will never be assigned automatically and need to be selected manually.
@@ -24,6 +28,15 @@ SID will only be assigned if filed by the pilot. If not filed, it will not be as
 
 `"pilotfiled": false`
 
-> available settings: true | false
+> available settings: true | false (default)
 
-
+wtc
+engineType
+engineCount
+mtow
+customRule
+area
+equip
+lvp
+timeFrom
+timeTo
