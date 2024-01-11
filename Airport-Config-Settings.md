@@ -6,12 +6,10 @@ Initially the restrictions per designator are checked. If a designator mets all 
 
 `"rwy": "26L",` `"rwy": "07C,07R",`
 
-**prio** <br>
+**prio** (mandatory) <br>
 SIDs are assigned based on the priority (1 - 98). If all restrictions are met, the SID with the highest priority will be assigned. SIDs with **prio 99** will never be assigned automatically and need to be selected manually. 
 
 It is possible to define the same prio multiple times. If there are no further restrictions that will lead to ignore a designator and there are multiple matches with the same prio, the first match found will be assigned.
-
-It ist mandatory to set a prio per designator.
 
 `"prio": 1`
 
@@ -33,6 +31,8 @@ SID will only be assigned if filed by the pilot. If not filed, it will not be as
 `"pilotfiled": false`
 
 > available settings: true | false (default)
+
+If the SID should also be assigned if not filed, a second designator without this option is required.
 
 **acftType**<br>
 If TRUE, SID is only assigned to defined aircraft. If FALSE, SID is not assigned to defined aircraft.
