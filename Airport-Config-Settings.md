@@ -1,7 +1,9 @@
 ## How the plugin is working
 Initially the restrictions per designator are checked. If a designator mets all conditions, it is internally stored. If not, the designator will be ignored. After that the designator with the highest priority is choosen as assigned SID. If later another designator with a lower priority is found it is the new internally stored one.
 
-## Settings
+## Airport Settings
+
+## Designator/SID Settings
 ##### Settings are in key:value pairs
 ##### If no setting is set in config the plugin falls back to the default value
 **rwy** <br>
