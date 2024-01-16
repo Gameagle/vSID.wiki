@@ -8,12 +8,56 @@ Settings are in "key:value" pairs. If no setting is set in config the plugin fal
 #### ICAO
 
 #### Airport Elevation
+Airport elevation to prevent the auto mode to edit flightplans in the air.
+
+`"elevation": 156`
+
+#### Runways
+Available runways to select for the runway menu.
+
+`"runways": "07L,07R,25L,25R"`
+        
+#### Arrival Runway as Departure Runway
+When arrival runways can be used as departure runway even if only active as arrival runway.
+
+`"ArrAsDep": false`
+
+> available settings: true | false (default)
+        
+#### Transition Altitude
+
+`"transAlt": 5000`
+
+#### Maximum Initial Climb
+Maximum initial climb to select in the climb menu.
+
+`"maxInitialClimb": 7000`
+
+#### Custom Rules
+All custom rules need to be defined initially in the airport settings. A name (can be choosen freely) and and the initial state (on = 1/off = 0) is required.
+
+`"customRules": {"high_traffic":0}` <br>
+
+> default: {}
+
+#### Time Mode
+It can be defined if the time mode for this airport is on or off by default. 
+
+`"timeMode": true` <br>
+
+> available settings: true | false (default)
+
+As all times are defined in local times, the airport time zone need to be defined.
+
+`"timezone": "Europe/Berlin"`
+
+Official TZ identifier can be found on [Wikipedia](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones). 
 
 ## Designator/SID Settings
 
 #### Runway
 
-`"rwy": "26L",` `"rwy": "07C,07R",` `default: ""`
+`"rwy": "26L",` `"rwy": "07C,07R",` <br> `default: ""`
 
 #### Priority (mandatory)
 SIDs are assigned based on the priority (1 - 98). If all restrictions are met, the SID with the highest priority will be assigned. SIDs with **prio 99** will never be assigned automatically and need to be selected manually. 
