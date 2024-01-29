@@ -109,8 +109,12 @@ If TRUE, SID is only assigned to defined aircraft. If FALSE, SID is not assigned
 #### Custom Rules
  `default: ""`
 
+When a custom rule is activated while the auto mode is in use, all outbounds without clearance received flag will get the new SID automatically if the rule applies.
+
 #### Areas
  `default: _not yet configured_`
+
+When a custom rule is activated while the auto mode is in use, all outbounds without clearance received flag will get the new SID automatically if the rule applies.
 
 #### Equipment
  `default: "" _still in validation_`
