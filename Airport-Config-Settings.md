@@ -112,9 +112,9 @@ If TRUE, SID is only assigned to defined aircraft. If FALSE, SID is not assigned
 When a custom rule is activated while the auto mode is in use, all outbounds without clearance received flag will get the new SID automatically if the rule applies.
 
 #### Areas
- `default: _not yet configured_`
-
-When a custom rule is activated while the auto mode is in use, all outbounds without clearance received flag will get the new SID automatically if the rule applies.
+ `default: ""`
+> available settings: "" | a matching name defined in areas section
+When an area is activated all outbounds without clearance received flag will get the new SID automatically if the rule applies.
 
 #### Equipment
  `default: "" _still in validation_`
@@ -131,3 +131,68 @@ When a custom rule is activated while the auto mode is in use, all outbounds wit
 **timeTo** <br>
  `default: -1 (= disabled)`
 > available settings: 0-24 (24h clock) | -1 (disabled)
+
+## Area settings
+If areas shall be used the "areas" keyword is needed, but can be ommitted if no areas are used at an airport.
+Each area needs at least three coordination identifier (to create a triangle at minimum).
+Coordination identifiers to not have to enclose the entire area. The last coordination identifier will be connected to the first.
+
+**active**
+`default: false`
+> available settings: true | false
+
+**Coordination identifier**<br>
+Anything name that describes a point (p1, p2, ... is suitable).
+Each coordination identifier consists of a pair of coordinates in "Euroscope" format (e.g. "N050.02.51.447", "E008.33.25.848")
+`no default value. Mandatory setting`<br>
+
+**lat**<br>
+`default: ""`<br>
+**lon**<br>
+`default: ""`
+
+## Example config
+```json
+{
+    "ICAO": {
+        "elevation": 123,
+        "runways": "36,18",
+        "ArrAsDep": true,
+        "transAlt": 5000,
+        "maxInitialClimb": 7000,
+        "customRules": {"rule1": false},
+        "timeMode": true,
+        "timezone": "Europe/Berlin",
+        "sids": {
+            "WAYPOINT": {
+                "DESIGNATOR": {
+                    "rwy": "36",
+                    "initial": 4000,
+                    "climbvia": true,
+                    "prio": 1,
+                    "pilotfiled": false,
+                    "wtc": "HJ",
+                    "engineType": "",
+                    "engineCount": 0,
+                    "mtow": 0,
+                    "customRule": "",
+                    "area": "south",
+                    "equip": "0",
+                    "lvp": -1,
+                    "timeFrom": -1,
+                    "timeTo": -1
+                }
+            }
+        },
+        "areas": {
+            "south": {
+                "active": false,
+                "p1": {"lat": "N050.02.20.342", "lon": "E008.35.26.388"},
+                "p2": {"lat": "N050.01.27.003", "lon": "E008.31.40.647"},
+                "p3": {"lat": "N050.00.55.348", "lon": "E008.31.57.202"},
+                "p4": {"lat": "N050.01.49.291", "lon": "E008.35.43.550"}
+            }
+        }
+    }
+}
+```
