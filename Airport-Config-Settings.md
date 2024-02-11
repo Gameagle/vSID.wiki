@@ -95,16 +95,28 @@ If TRUE, SID is only assigned to defined aircraft. If FALSE, SID is not assigned
 > available settings: true | false
 
 #### Wake Turbulence Category (WTC)
- `default: ""`
+By default all wake turbulence categories are accepted. If the SID should be assigned to a specific or multiple specific WTCs, this can be set here.
+
+`"wtc": "LM"` `default: ""`
+> available settings: LMHJ
 
 #### Enginetype
- `default: ""`
+If the SID should be used for a specific enginetype only.
+
+`"enginetype": "PT"` `default: ""` 
+
+> available settings: J (jet), T (turbo-prop), P (piston)
 
 #### Amount of Engines
- `default: 0`
+If the SID should be used for a specific amount of engines only (e.g. 2 engined heavies).
+
+`"amount": 2` `default: 0`
 
 #### Maximum Take-Off Weight (MTOW)
- `default: 0`
+If the SID should be used for a aircraft below a maximum take-off weight only.
+
+`"mtow": 130000' (value in kg) `default: 0`
+
 
 #### Custom Rules
  `default: ""`
