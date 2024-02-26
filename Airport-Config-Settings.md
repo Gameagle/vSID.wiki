@@ -103,14 +103,14 @@ By default all wake turbulence categories are accepted. If the SID should be ass
 #### Enginetype
 If the SID should be used for a specific enginetype only.
 
-`"enginetype": "PT"` `default: ""` 
+`"engineType": "PT"` `default: ""` 
 
 > available settings: J (jet), T (turbo-prop), P (piston)
 
 #### Amount of Engines
 If the SID should be used for a specific amount of engines only (e.g. 2 engined heavies).
 
-`"amount": 2` `default: 0`
+`"engineCount": 0,` `default: 0`
 
 #### Maximum Take-Off Weight (MTOW)
 If the SID should be used for a aircraft below a maximum take-off weight only.
