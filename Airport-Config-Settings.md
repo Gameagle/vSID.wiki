@@ -119,6 +119,9 @@ If the SID should be used for a aircraft below a maximum take-off weight only.
 
 
 #### Custom Rules
+When a custom rule is active, all designators per waypoint without custom rules will be ignored. If no custom rule is defined for a waypoint, designators will be assigned as usual. Depending on what you would like to configure, it might be required to define designators multiple times with and without rule.
+
+
  `default: ""`
 
 When a custom rule is activated while the auto mode is in use, all outbounds without clearance received flag will get the new SID automatically if the rule applies.
