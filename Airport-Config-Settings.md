@@ -23,15 +23,18 @@ To enable the auto mode to turn off automatically depending on the active ATC st
 "appSI": {"HMM, PADL, PADH"} (example of EDDG, where HMM is responsible for topdown service while PADL and PADH are staffed)
 
 The SI furthest to the left has the highest priority for the airport.
+
+> default: {}
         
 #### Arrival Runway as Departure Runway
 When arrival runways can be used as departure runway even if only active as arrival runway.
 
-`"ArrAsDep": false`
+`"ArrAsDep": true`
 
 > available settings: true | false (default)
         
 #### Transition Altitude
+Airport Transition Altitude.
 
 `"transAlt": 5000`
 
@@ -43,9 +46,11 @@ Maximum initial climb to select in the climb menu.
 #### Custom Rules
 All custom rules need to be defined initially in the airport settings. A name (can be choosen freely) and and the initial state (on = 1/off = 0) is required.
 
-`"customRules": {"high_traffic":0}` <br>
+`"customRules": {"traalg":0}`
 
 > default: {}
+
+Example: When TRA/EDR Allgäu (ALG) is active, the Waypoint should not be assigned automatically.
 
 #### Time Mode
 It can be defined if the time mode for this airport is on or off by default. 
@@ -65,78 +70,95 @@ Official TZ identifier can be found on [Wikipedia](https://en.wikipedia.org/wiki
 #### Runway
 Corresponding runway for the SID designator. If a designator is used for multiple runways, they can be specified here as well. The first active runway will be assigned. 
 
-`"rwy": "26L",` `"rwy": "07C,07R",` <br> `default: ""`
+`"rwy": "26L",` `"rwy": "07C,07R",` 
+
+> default: ""
 
 #### Priority (mandatory)
 SIDs are assigned based on the priority (1 - 98). If all restrictions are met, the SID with the highest priority will be assigned. SIDs with **prio 99** will never be assigned automatically and need to be selected manually. 
 
 It is possible to define the same prio multiple times. If there are no further restrictions that will lead to ignore a designator and there are multiple matches with the same prio, the first match found will be assigned.
 
-`"prio": 1` <br> `default: 99`
+`"prio": 1` 
+
+> default value: 99
 
 #### Initial Climb
 Initial climb in feet.
 
-`"initial": 7000` <br> `default: 0`
+`"initial": 7000` 
+
+> default value: 0
 
 #### Climb via SID | Altitude Highlight
 SID has specific altitude or speed restrictions that requires a special phraseology. Initial climb is colored (see general settings) based on this setting. It could also be used for anything that need special attention if there is not such a difference for the phraseology in other countries.
 
-`"climbvia": false` `default: false`
+`"climbvia": false`
 
 > available settings: true | false (default)
 
 #### Pilotfiled SID
 SID will only be assigned if filed by the pilot. If not filed, it will not be assigned by the plugin and need to be selected manually.
 
-`"pilotfiled": false` `default: false`
+`"pilotfiled": true`
 
-> available settings: true | false
+> available settings: true | false (default)
 
 If the SID should also be assigned if not filed, a second designator without this option is required.
 
 #### Aircraft Type
 If TRUE, SID is only assigned to defined aircraft. If FALSE, SID is not assigned to defined aircraft.
 
-`"acftType": {"B744": true, "B748": true}`  `default: {} (empty)`
+`"acftType": {"B744": true, "B748": true}`
 
-> available settings: true | false
+> available settings: true | false <br> default: {} (empty)
 
 #### Wake Turbulence Category (WTC)
 By default all wake turbulence categories are accepted. If the SID should be assigned to a specific or multiple specific WTCs, this can be set here.
 
-`"wtc": "LM"` <br> `default: ""`
-> available settings: LMHJ
+`"wtc": "LM"` 
+
+> available settings: LMHJ <br> default: ""
 
 #### Enginetype
 If the SID should be used for a specific enginetype only.
 
-`"engineType": "PT"` <br> `default: ""` 
+`"engineType": "PT"` 
 
-> available settings: J (jet), T (turbo-prop), P (piston)
+> available settings: J (jet), T (turbo-prop), P (piston) <br> default: ""
 
 #### Amount of Engines
 If the SID should be used for a specific amount of engines only (e.g. 2 or 3 engined heavies).
 
-`"engineCount": 3,` <br> `default value (disabled): 0`
+`"engineCount": 3,` 
+
+> default value: 0 (disabled)
 
 If not specified any amount is accepted.
 
 #### Maximum Take-Off Weight (MTOW)
 If the SID should be used for a aircraft below a maximum take-off weight only.
 
-`"mtow": 130000' (value in kg) <br> `default value (disabled): 0`
+`"mtow": 130000` (value in kg) 
+
+> default value: 0 (disabled)
 
 #### Custom Rules
 When a custom rule is active, all designators per waypoint without custom rules will be ignored. If no custom rule is defined for a waypoint, designators will be assigned as usual. Depending on what you would like to configure, it might be required to define designators multiple times with and without rule.
 
- `default: ""`
+`"customRule": "traalg"`
+
+> default: ""
 
 When a custom rule is activated while the auto mode is in use, all outbounds without clearance received flag will get the new SID automatically if the rule applies.
 
 #### Areas
- `default: ""`
-> available settings: "" | a matching name defined in areas section
+SID will only be assigned to outbounds in the specified area.
+
+`"area": "cargo"`
+
+> available settings: "" | a matching name defined in areas section <br> default: ""
+
 When an area is activated all outbounds without clearance received flag will get the new SID automatically if the rule applies.
 
 #### Equipment
@@ -145,31 +167,29 @@ When an area is activated all outbounds without clearance received flag will get
 #### Low Visibility Procedures (LVP)
 Used if there is a specific SID assignment for low visibility operations. When the LVP mode is active, only designators with the LVP on setting will be assigned. If a waypoint has no LVP mode in the settings, SID will be assigned the same way as the mode is off. 
 
-`"lvp": 1,` <br> `default value (disabled): -1`
+`"lvp": 1,` 
 
-> available settings: 1 (on) | 0 (off) | -1 (disabled)
+> available settings: 1 (on) | 0 (off) | -1 (disabled) <br> default value: -1 (disabled)
 
 #### Active Arrival/Departure Runways
 Used if a SID is only used during specific runway configurations.
 
-`"actArrRwy": {"all": "07L,07R"},`
-`"actArrRwy": {"any": "07L,07R"},`
-`"actDepRwy": {"all": "07L,07R"},`
-`"actDepRwy": {"any": "07L,07R"},`
+`"actArrRwy": {"all": "07L,07R"},` <br>
+`"actArrRwy": {"any": "07L,07R"},` <br>
+`"actDepRwy": {"all": "07L,07R"},` <br>
+`"actDepRwy": {"any": "07L,07R"},` <br>
 
-`default: {}` (empty)
+> default: {}
 
-ALL = All specified runways need to be active.
+ALL = All specified runways need to be active. <br>
 ANY = At least one of the specified runways need to be active.
 
 #### Time Settings
-**timeFrom** <br>
- `default: -1 (= disabled)`
-> available settings: 0-24 (24h clock) | -1 (disabled)
+For SIDs only available during specific times (e.g. noise abatement SIDs during night).
 
-**timeTo** <br>
- `default: -1 (= disabled)`
-> available settings: 0-24 (24h clock) | -1 (disabled)
+`"timeFrom": 22,` <br> `"timeTo": 06,`
+
+> available settings: 0-24 (24h clock) | -1 (disabled) <br> default: -1 (disabled)
 
 ## Area settings
 If areas shall be used the "areas" keyword is needed, but can be ommitted if no areas are used at an airport.
