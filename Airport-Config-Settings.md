@@ -26,13 +26,6 @@ The SI furthest to the left has the highest priority for the airport.
 
 > default: {}
         
-#### Arrival Runway as Departure Runway
-When arrival runways can be used as departure runway even if only active as arrival runway.
-
-`"ArrAsDep": true`
-
-> available settings: true | false (default)
-        
 #### Transition Altitude
 Airport Transition Altitude.
 
@@ -111,7 +104,7 @@ If TRUE, SID is only assigned to defined aircraft. If FALSE, SID is not assigned
 
 `"acftType": {"B744": true, "B748": true}`
 
-> available settings: true | false <br> default: {} (empty)
+> available settings: true | false <br> default: {}
 
 #### Wake Turbulence Category (WTC)
 By default all wake turbulence categories are accepted. If the SID should be assigned to a specific or multiple specific WTCs, this can be set here.
@@ -191,24 +184,29 @@ For SIDs only available during specific times (e.g. noise abatement SIDs during 
 
 > available settings: 0-24 (24h clock) | -1 (disabled) <br> default: -1 (disabled)
 
-## Area settings
+## Area Settings
 If areas shall be used the "areas" keyword is needed, but can be ommitted if no areas are used at an airport.
 Each area needs at least three coordination identifier (to create a triangle at minimum).
 Coordination identifiers to not have to enclose the entire area. The last coordination identifier will be connected to the first.
 
-**active**
-`default: false`
-> available settings: true | false
+#### Active by default
+`"active": true,`
+> available settings: true | false (default)
 
-**Coordination identifier**<br>
+#### Coordination Identifier
 Anything name that describes a point (p1, p2, ... is suitable).
 Each coordination identifier consists of a pair of coordinates in "Euroscope" format (e.g. "N050.02.51.447", "E008.33.25.848")
-`no default value. Mandatory setting`<br>
 
-**lat**<br>
-`default: ""`<br>
-**lon**<br>
-`default: ""`
+`"p1": {"lat": "N050.02.20.342", "lon": "E008.35.26.388"},`
+
+> no default value, mandatory setting when used
+
+#### Arrival Runway as Departure Runway
+When arrival runways can be used as departure runway even if only active as arrival runway. This setting is only available in combination with areas.
+
+`"arrAsDep": true`
+
+> available settings: true | false (default)
 
 ## Example config
 ```json
@@ -216,7 +214,6 @@ Each coordination identifier consists of a pair of coordinates in "Euroscope" fo
     "ICAO": {
         "elevation": 123,
         "runways": "36,18",
-        "ArrAsDep": true,
         "transAlt": 5000,
         "maxInitialClimb": 7000,
         "customRules": {"rule1": false},
@@ -230,22 +227,25 @@ Each coordination identifier consists of a pair of coordinates in "Euroscope" fo
                     "climbvia": true,
                     "prio": 1,
                     "pilotfiled": false,
-                    "wtc": "HJ",
+                    "wtc": "",
                     "engineType": "",
                     "engineCount": 0,
                     "mtow": 0,
-                    "customRule": "",
-                    "area": "south",
+                    "customRule": "rule1",
+                    "area": "",
                     "equip": "0",
                     "lvp": -1,
                     "timeFrom": -1,
                     "timeTo": -1
+                    "actArrRwy": {},
+                    "actDepRwy": {}
                 }
             }
         },
         "areas": {
             "south": {
                 "active": false,
+                "arrAsDep": true,
                 "p1": {"lat": "N050.02.20.342", "lon": "E008.35.26.388"},
                 "p2": {"lat": "N050.01.27.003", "lon": "E008.31.40.647"},
                 "p3": {"lat": "N050.00.55.348", "lon": "E008.31.57.202"},
