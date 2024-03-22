@@ -6,6 +6,7 @@ Settings are in "key:value" pairs. If no setting is set in config the plugin fal
 ## Airport Settings
 
 #### ICAO
+Airport ICAO Code
 
 #### Airport Elevation
 Airport elevation to prevent the auto mode to edit flightplans in the air.
@@ -59,6 +60,9 @@ As all times are defined in local times, the airport time zone need to be define
 Official TZ identifier can be found on [Wikipedia](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones). 
 
 ## Designator/SID Settings
+A designator can be defined multiple times with different settings by adding a number at the end. This option enables a lot of possibilities to have a working setup for almost every special case at the airport.
+
+`"A": {...}`, `"N1": {...}`, `"N2": {...}`
 
 #### Runway
 Corresponding runway for the SID designator. If a designator is used for multiple runways, they can be specified here as well. The first active runway will be assigned. 
