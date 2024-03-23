@@ -21,7 +21,7 @@ Available runways to select for the runway menu.
 #### Approach Sector Indicators
 To enable the auto mode to turn off automatically depending on the active ATC stations. This is only required for APP and CTR stations. 
 
-`"appSI": {"HMM, PADL, PADH"}` (example of EDDG, where HMM is responsible for topdown service while PADL and PADH are staffed)
+`"appSI": "HMM, PADL, PADH"` (example of EDDG, where HMM is responsible for topdown service while PADL and PADH are staffed)
 
 The SI furthest to the left has the highest priority for the airport.
 
