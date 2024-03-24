@@ -1,0 +1,80 @@
+
+
+# Example file
+```json
+{
+    "airportConfigs": "../vSID Airportconfig",
+    "grp": "config/grp",
+    "colors": {
+        "sidSuggestion": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+        },
+        "suggestedSidSet": {
+            "r": 0,
+            "g": 255,
+            "b": 0
+        },
+        "customSidSuggestion": {
+            "r": 230,
+            "g": 230,
+            "b": 60
+        },
+        "customSidSet": {
+            "r": 255,
+            "g": 120,
+            "b": 30
+        },
+        "noSid": {
+            "r": 220,
+            "g": 30,
+            "b": 20
+        },
+        "suggestedClmb": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+        },
+        "customClmbSet": {
+            "r": 255,
+            "g": 120,
+            "b": 30
+        },
+        "clmbSet": {
+            "r": 50,
+            "g": 240,
+            "b": 210
+        },
+        "clmbViaSet": {
+            "r": 0,
+            "g": 255,
+            "b": 0
+        },
+        "rwyNotSet": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+        },
+        "rwySet": {
+            "r": 0,
+            "g": 255,
+            "b": 0
+        },
+        "notDepRwySet": {
+            "r": 230,
+            "g": 230,
+            "b": 60
+        },
+        "squawkSet": {
+            "r": 255,
+            "g": 255,
+            "b": 255
+        },
+        "squawkNotSet": {
+            "r": 230,
+            "g": 230,
+            "b": 60
+        }
+    }
+}
