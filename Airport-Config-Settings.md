@@ -85,7 +85,7 @@ Initial climb in feet.
 
 `"initial": 7000` 
 
-> default value: 0
+> default value: 0 | no initial climb will be displayed or set by the plugin
 
 #### Climb via SID | Altitude Highlight
 SID has specific altitude or speed restrictions that requires a special phraseology. Initial climb is colored (see general settings) based on this setting. It could also be used for anything that need special attention if there is not such a difference for the phraseology in other countries.
