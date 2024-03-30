@@ -4,6 +4,7 @@ Initially the restrictions per designator are checked. If a designator mets all 
 Settings are in "key:value" pairs. If no setting is set in config the plugin falls back to the default value.
 
 ## Airport Settings
+Airport settings are configured as .json file. It is recommended to have a single file per airport to keep the overview (e.g. icao.json). An example setting can be found below. 
 
 #### ICAO
 Airport ICAO Code
