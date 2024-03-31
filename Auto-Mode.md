@@ -24,5 +24,5 @@ The auto mode can be deactivated with the following command:
 
 Additionally, the auto mode will be automatically deactivated, as soon as a lower station comes online. If a station at the same level comes online (e.g. two ground stations) the auto mode remains active.
 
-# WIP: Auto Mode Check
+# Auto Mode Check
 If more than one controller has the auto mode active, all controllers with active auto mode will get a warning as soon as a flightplan is edited by the auto mode of different controller using vSID. 
