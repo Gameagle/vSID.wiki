@@ -38,3 +38,21 @@ Shuts down auto mode for all active airports
 #### Areas
 
 > .vsid area [icao] [areaname]
+
+#### Debug
+
+If you're interested in debug messages the following command can be used
+
+> .vsid debug
+
+Activates ALL debug messages and opens/closes the debugging console
+
+> .vsid debug all | sid | rwy | atc
+
+Opens the debugging console if not already open and switches to the specified debugging "area"
+
+sid: Messages for sid evaluation
+
+rwy: Messages on why a rwy is marked as set by ATC in the rwy tagItem
+
+atc: Messages on atc updates and if a controller is ignored, set for an active airport or skipped (observer, invalid freq. etc.)
