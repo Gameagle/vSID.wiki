@@ -15,7 +15,8 @@ If it is required to activate the auto mode even if a lower station is online, i
 
 > .vsid auto icao
 
-This forced mode should only be used carefully (e.g. if two DEL stations are online during an event). If no station below or at the same level is online, the command can't be used.  
+This forced mode should only be used carefully (e.g. if two DEL stations are online during an event). If no station below or at the same level is online, the command can't be used.
+If auto mode is alread active at the specified airport it will be deactivated only for this airport.
 
 # Disable Auto Mode
 The auto mode can be deactivated with the following command:
