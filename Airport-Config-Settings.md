@@ -20,7 +20,7 @@ Available runways to select for the runway menu.
 `"runways": "07L,07R,25L,25R"`
 
 #### Approach Sector Indicators
-To enable the auto mode to turn off automatically depending on the active ATC stations. This is only required for APP and CTR stations. 
+To enable the auto mode to turn off automatically depending on the active ATC stations. This is only required for APP and CTR stations. When no APP station is defined, the ICAO_X_APP will be used with all APP stations with the same, highest priority.
 
 `"appSI": "HMM, PADL, PADH"` (example of EDDG, where HMM is responsible for topdown service while PADL and PADH are staffed)
 
