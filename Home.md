@@ -1,6 +1,8 @@
 Welcome to the vSID wiki!
 
-Windows runtime Version V14.38.33135 (released FEb 2024) or later required! https://aka.ms/vs/17/release/vc_redist.x86.exe
+Here you will find all important information to run the plugin.
+
+Windows runtime Version V14.38.33135 (https://aka.ms/vs/17/release/vc_redist.x86.exe - released FEB 2024) or later required! Otherwise the plugin might cause Euroscope crashes in combination with other plugins.
 
 ## SID Assignment
 
