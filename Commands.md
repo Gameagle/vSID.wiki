@@ -56,3 +56,7 @@ sid: Messages for sid evaluation
 rwy: Messages on why a rwy is marked as set by ATC in the rwy tagItem
 
 atc: Messages on atc updates and if a controller is ignored, set for an active airport or skipped (observer, invalid freq. etc.)
+
+> .vsid request
+
+Will display all open requests stored by the plugin.
