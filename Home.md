@@ -1,5 +1,7 @@
 Welcome to the vSID wiki!
 
+Windows runtime Version V14.38.33135 (released FEb 2024) or later required! https://aka.ms/vs/17/release/vc_redist.x86.exe
+
 ## SID Assignment
 
 vSID is an Euroscope plugin designed to assign runways, standard instrument departures (SIDs) and initial climbs to departing traffic, based on a variaty of conditions.
