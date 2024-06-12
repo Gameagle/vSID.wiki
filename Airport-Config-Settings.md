@@ -9,6 +9,8 @@ Airport settings are configured as .json file. It is recommended to have a singl
 #### ICAO
 Airport ICAO Code
 
+Caution: ICAO code need to be written in UPPER case!
+
 #### Airport Elevation
 Airport elevation to prevent the auto mode to edit flightplans in the air.
 
