@@ -1,9 +1,15 @@
-
-
 # Example file
+> **configured paths are relative to the .dll path**
+
+### Optional values
+* "grp" - defaults to the path next to the .dll
+* "requests"
+  * caution defaults to 2 (minutes)
+  * warning defaults to 5 (minutes)
 ```json
 {
     "airportConfigs": "../vSID Airportconfig",
+    "grp": "config/grp"
     "colors": {
         "sidSuggestion": {
             "r": 255,
