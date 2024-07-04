@@ -73,9 +73,11 @@ SID designator used to create the SID name.
 > default: ""
 
 #### Waypoint
-If the last waypoint of the SID deviates of the waypoint used in the SID name (the one used in the setting above), it need to specified here to match the correct SID. 
+If the last waypoint of the SID deviates of the waypoint/name used in the SID name (the one used in the setting above), it need to specified here to match the correct SID. 
 
 `"wpt": "ZELTI"` 
+
+"XXX" is used when all waypoints should be accepted for this SID.
 
 > default: ""
 
