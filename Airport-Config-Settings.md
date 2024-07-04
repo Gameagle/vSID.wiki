@@ -63,9 +63,21 @@ As all times are defined in local times, the airport time zone need to be define
 Official TZ identifier can be found on [Wikipedia](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones). 
 
 ## Designator/SID Settings
-A designator can be defined multiple times with different settings by adding a number at the end. This option enables a lot of possibilities to have a working setup for almost every special case at the airport.
+A designator can be defined multiple times with different settings. This option enables a lot of possibilities to have a working setup for almost every special case at the airport.
 
-`"A": {...}`, `"N1": {...}`, `"N2": {...}`
+#### Designator
+SID designator used to create the SID name.
+
+`"designator": "F"` 
+
+> default: ""
+
+#### Waypoint
+If the last waypoint of the SID deviates of the waypoint used in the SID name (the one used in the setting above), it need to specified here to match the correct SID. 
+
+`"wpt": "ZELTI"` 
+
+> default: ""
 
 #### Runway
 Corresponding runway for the SID designator. If a designator is used for multiple runways, they can be specified here as well. The first active runway will be assigned. 
