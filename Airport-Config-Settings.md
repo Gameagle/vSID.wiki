@@ -63,7 +63,7 @@ As all times are defined in local times, the airport time zone need to be define
 Official TZ identifier can be found on [Wikipedia](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones). 
 
 ## Designator/SID Settings
-A designator can be defined multiple times with different settings. This option enables a lot of possibilities to have a working setup for almost every special case at the airport.
+A designator can be defined multiple times with different settings. This option enables a lot of possibilities to have a working setup for almost every special case at the airport. A sequential number per SID waypoint is always required as "key" due to the .json format (see example).
 
 #### Designator
 SID designator used to create the SID name.
@@ -241,8 +241,9 @@ When arrival runways can be used as departure runway even if only active as arri
         "timeMode": true,
         "timezone": "Europe/Berlin",
         "sids": {
-            "WAYPOINT": {
-                "DESIGNATOR": {
+            "SID_WAYPOINT_NAME": {
+                "1":{
+                    "designator":"A",
                     "rwy": "36",
                     "initial": 4000,
                     "climbvia": true,
@@ -260,8 +261,14 @@ When arrival runways can be used as departure runway even if only active as arri
                     "timeTo": -1
                     "actArrRwy": {},
                     "actDepRwy": {}
-                }
-            }
+                },
+                "2":{
+                    "designator":"B",
+                    "rwy": "18",
+                    "initial": 4000,
+                    "climbvia": true,
+                    "prio": 1,
+               }
         },
         "areas": {
             "south": {
