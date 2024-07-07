@@ -11,12 +11,11 @@ The auto mode will be activated for all active airports, where the controller us
 
 For Tower, Ground and Delivery stations the auto mode can only be activated for the own airport (based on the login ICAO code, e.g. EDDS_TWR). For all other active airports the airport will not be activated. 
 
-If it is required to activate the auto mode even if a lower station is online, it can be done with the following command (forced auto mode):
+**Forced auto mode:** If it is required to activate the auto mode even if a lower station is online, it can be done with the following command:
 
 > .vsid auto icao
 
 This forced mode should only be used carefully (e.g. if two DEL stations are online during an event). If no station below or at the same level is online, the command can't be used.
-If auto mode is alread active at the specified airport it will be deactivated only for this airport.
 
 # Disable Auto Mode
 The auto mode can be deactivated with the following command:
