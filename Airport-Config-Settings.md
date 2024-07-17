@@ -89,7 +89,9 @@ Corresponding runway for the SID designator. If a designator is used for multipl
 > default: ""
 
 #### Priority (mandatory)
-SIDs are assigned based on the priority (1 - 98). If all restrictions are met, the SID with the highest priority will be assigned. SIDs with **prio 99** will never be assigned automatically and need to be selected manually. 
+SIDs are assigned based on the priority (1 - 98). If all restrictions are met, the SID with the highest priority will be assigned. 
+
+SIDs with **prio 99** (lowest prio, e.g. if a designator will not be assigned generally) and **prio 0** (highest prio, e.g. if a designator should be deactived with a rule/area) will never be assigned automatically and need to be selected manually. 
 
 It is possible to define the same prio multiple times. If there are no further restrictions that will lead to ignore a designator and there are multiple matches with the same prio, the first match found will be assigned.
 
@@ -158,7 +160,7 @@ If the SID should be used for a aircraft below a maximum take-off weight only.
 > default value: 0 (disabled)
 
 #### Custom Rules
-When a custom rule is active, all designators per waypoint without custom rules will be ignored. If no custom rule is defined for a waypoint, designators will be assigned as usual. Depending on what you would like to configure, it might be required to define designators multiple times with and without rule.
+Custom rules are used as all other item and can activated or deactibated. The specific SID will only by assigned if a cutom rule is active. Priority "0" should be used if a rule should deactivate the automatic assignment for this designator. 
 
 `"customRule": "traalg"`
 
@@ -173,10 +175,16 @@ SID will only be assigned to outbounds in the specified area.
 
 > available settings: "" | a matching name defined in areas section <br> default: ""
 
-When an area is activated all outbounds without clearance received flag will get the new SID automatically if the rule applies.
+Priority "0" should be used if a rule should deactivate the automatic assignment for this designator. 
 
 #### Equipment
- `default: "" _still in validation_`
+ICAO flightplan equipment including PBN codes can be defined wether they need to be available or not. It's also possible to define if "RNAV" or "NON-RNAV" is required for a SID.  
+
+`"equip": {"RNAV": true, "NON-RNAV": true, "T": false}`
+
+> default: "equip": {"RNAV": true"}
+
+By default all aircraft with NO equipment or PBN filed at all are assumed to be RNAV capable (this will results in less false NON-RNAV as the other way around). NON-RNAV traffic need to file the equipment without ICAO RNAV equipment codes (A, B, G, R) and PBN!
 
 #### Low Visibility Procedures (LVP)
 Used if there is a specific SID assignment for low visibility operations. When the LVP mode is active, only designators with the LVP on setting will be assigned. If a waypoint has no LVP mode in the settings, SID will be assigned the same way as the mode is off. 
