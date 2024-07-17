@@ -41,13 +41,13 @@ Maximum initial climb to select in the climb menu.
 `"maxInitialClimb": 7000`
 
 #### Custom Rules
-All custom rules need to be defined initially in the airport settings. A name (can be choosen freely) and and the initial state (on = 1/off = 0) is required.
+All custom rules need to be defined initially in the airport settings. A name (can be choosen freely) and and the initial state (on = true/off = false) is required.
 
-`"customRules": {"traalg":0}`
+`"customRules": {"traalg": false}`
 
 > default: {}
 
-Example: When TRA/EDR Allgäu (ALG) is active, the Waypoint should not be assigned automatically.
+Example: When the restricted area (TRA/EDR) Allgäu (ALG) is active, the SID via waypoint ALG should not be assigned automatically.
 
 #### Time Mode
 It can be defined if the time mode for this airport is on or off by default. 
