@@ -129,6 +129,13 @@ If TRUE, SID is only assigned to defined aircraft. If FALSE, SID is not assigned
 
 > available settings: true | false <br> default: {}
 
+#### Destination
+If TRUE, SID is only assigned to defined destination, all other destinations will be skipped. If FALSE, SID is not assigned to defined destination.
+
+`"dest": {"EDDN": true}`
+
+> available settings: true | false <br> default: {}
+
 #### Wake Turbulence Category (WTC)
 By default all wake turbulence categories are accepted. If the SID should be assigned to a specific or multiple specific WTCs, this can be set here.
 
