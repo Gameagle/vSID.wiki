@@ -178,7 +178,7 @@ SID will only be assigned to outbounds in the specified area.
 Priority "0" should be used if a rule should deactivate the automatic assignment for this designator. 
 
 #### Equipment
-ICAO flightplan equipment including PBN codes can be defined wether they need to be available or not. It's also possible to define if "RNAV" or "NON-RNAV" is required for a SID.  
+ICAO flightplan equipment including PBN codes can be defined wether they need to be available or not. When pilots file FAA equipment the plugin will transform this into the ICAO equipment codes internally. It's also possible to define if "RNAV" or "NON-RNAV" is required for a SID.  
 
 `"equip": {"RNAV": true, "NON-RNAV": true, "T": false}`
 
