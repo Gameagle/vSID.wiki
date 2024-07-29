@@ -193,7 +193,9 @@ ICAO flightplan equipment including PBN codes can be defined wether they need to
 
 By default all aircraft with NO equipment or PBN filed at all are assumed to be RNAV capable (this will results in less false NON-RNAV as the other way around). NON-RNAV traffic need to file the equipment without ICAO RNAV equipment codes (A, B, G, R) and PBN!
 
-> FAA Codes: X, T, U = SF | A, B, D = SDF | M, N, P = DFILTUV | C, I, Y = SDFIRY | G, S, V = SDFGRY | W = SDFWY | Z = SDE2E3FIJ1RWY | L = SDE2E3FGIJ1RWY
+> FAA Codes: T, U = SF | A, B, D = SDF | M, N, P = DFILTUV | **C, I, Y** = SDFIRY | **G, S, V** = SDFGRY | W = SDFWY | ****Z = SDE2E3FIJ1RWY | **L, X** = SDE2E3FGIJ1RWY (bold = RNAV)
+
+Due to some network/plugin issues with equipment codes, FAA code "X" (NON-RNAV, no transponder) is considered as "L" (RNAV) as this will result in less misinterpretations.
 
 #### Low Visibility Procedures (LVP)
 Used if there is a specific SID assignment for low visibility operations. When the LVP mode is active, only designators with the LVP on setting will be assigned. If a waypoint has no LVP mode in the settings, SID will be assigned the same way as the mode is off. 
