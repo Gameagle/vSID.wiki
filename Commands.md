@@ -1,27 +1,33 @@
+### Synchronization
+> .vsid sync
 
-#### Help
+All open requests, ground states and the clearance received flags are synchronized between all controllers.
+
+### Help
 > .vsid
 
-Help text. Prints out available commands
+Help text. Prints out available commands.
 
-#### Low Visibility Procedures
+### Low Visibility Procedures
 > .vsid lvp [icao]
 
 Prints out LVP setting for every active airport. [icao] toggles LVP for this airport.
 
-#### Time Mode
+### Time Mode
 
 > .vsid time/night [icao]
 
 Prints out time setting for every active airport. [icao] toggles time for this airport. Determines if SIDs with a given time frame is considered.
 
-#### Rules
+### Rules
 
 > .vsid rule [icao] [rulename]
 
-Prints out every rule setting for every airport. [icao] prints out every rule setting for this airport. [icao] [rulename] toggles the specified rule for this airport.
+* prints out every rule setting for every airport
+* [icao] prints out every rule setting for this airport
+* [icao] [rulename] toggles the specified rule for this airport
 
-#### Auto-Modus
+### Auto-Modus
 
 > .vsid auto
 
@@ -35,11 +41,11 @@ Shows where auto mode is active (it might be disabled due to lower controllers o
 
 Shuts down auto mode for all active airports
 
-#### Areas
+### Areas
 
 > .vsid area [icao] [areaname]
 
-#### Debug
+### Debug
 
 If you're interested in debug messages the following command can be used
 
