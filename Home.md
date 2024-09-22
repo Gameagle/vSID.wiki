@@ -25,3 +25,8 @@ Next to the SID assignment, the plugin also offers a TagItem to show the assigne
 
 ## Requests
 vSID also offers a function to track requests for startup, pushback, taxi and departure (including timer). This requests will be syncronised with online ATC stations. 
+
+## Start-Up Counter (WIP - EDDF only)
+The startup counter counts all active startup approvals with status startup, pushback, taxi, departure, (lineup, de-ice, standby). 
+
+A flight will be deleted from the counter when reaching 50 KTS during take-off run. 
