@@ -26,7 +26,7 @@ Next to the SID assignment, the plugin also offers a TagItem to show the assigne
 ## Requests
 vSID also offers a function to track requests for startup, pushback, taxi and departure (including timer). This requests will be syncronised with online ATC stations. 
 
-To synchronize the own active requests, ground status and clearance received flags with a new controller.
+The own active requests, ground status and clearance received flags can be synchronized with a new controller with the following command:
 
 **Command:** ".vsid sync" 
 
@@ -38,3 +38,6 @@ The startup counter counts all active startup approvals with status startup, pus
 **Command:** ".vsid startup"
 
 A flight will be deleted from the counter when reaching 50 KTS during take-off run. 
+
+## SID TagItem
+The vSID TagItem "SID" can be used in lists and tags. For all airborn aircraft with no SID set (no SID/RWY in the flightplan) only the first waypoint is displayed as it is not confirmed which SID is used.
