@@ -76,6 +76,11 @@ If TRUE, SID is only assigned to defined destination, all other destinations wil
 
 > available settings: true | false <br> default: {}
 
+## Route Restrictions
+When a specific waypoint or airway need to be part of the filed route or is not allowed, the following setting can be used.
+
+`"route": {"allow": {"1": "NETEX,RASCA", "2": "NETEX,DELOM"}, "deny": {"1": "Z82"}`
+
 ## Wake Turbulence Category (WTC)
 By default all wake turbulence categories are accepted. If the SID should be assigned to a specific or multiple specific WTCs, this can be set here.
 
