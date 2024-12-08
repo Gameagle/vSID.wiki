@@ -35,7 +35,7 @@ The new station do not need to do anything to receive the synchronisation.
 ## Start-Up Counter
 The startup counter counts all active startup approvals with status startup, pushback, taxi, departure, (lineup). 
 
-**Command:** ".vsid startup"
+**Command:** ".vsid menu" => click on the airport to open the startup counter
 
 A flight will be deleted from the counter when reaching 50 KTS during take-off run. 
 
