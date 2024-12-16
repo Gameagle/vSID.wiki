@@ -20,7 +20,7 @@ To enable the auto mode to turn off automatically depending on the active ATC st
 
 `"appSI": "HMM, PADL, PADH"` (example of EDDG, where HMM is responsible for topdown service while PADL and PADH are staffed)
 
-The SI furthest to the left has the highest priority for the airport.
+The SI furthest to the left has the highest priority for the airport.** To use the auto mode as CTR (incl. APP when the login is different than the airport ICAO) the SIs need to be defined!**
 
 > default: {}
         
