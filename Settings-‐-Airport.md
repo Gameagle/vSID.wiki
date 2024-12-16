@@ -3,7 +3,7 @@ Airport settings are configured as .json file. It is recommended to have a singl
 ## Airport ICAO Code
 Airport ICAO Code.
 
-Caution: ICAO code need to be written in UPPER case!
+**Caution: ICAO code need to be written in UPPER case!**
 
 ## Airport Elevation
 Airport elevation to prevent the auto mode to edit flightplans in the air.
@@ -20,7 +20,9 @@ To enable the auto mode to turn off automatically depending on the active ATC st
 
 `"appSI": "HMM, PADL, PADH"` (example of EDDG, where HMM is responsible for topdown service while PADL and PADH are staffed)
 
-The SI furthest to the left has the highest priority for the airport.** To use the auto mode as CTR (incl. APP when the login is different than the airport ICAO) the SIs need to be defined!**
+The SI furthest to the left has the highest priority for the airport. 
+
+**To use the auto mode as CTR (incl. APP when the login is different than the airport ICAO) the SIs need to be defined!**
 
 > default: {}
         
