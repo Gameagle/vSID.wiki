@@ -144,7 +144,7 @@ Each coordination identifier consists of a pair of coordinates in "Euroscope" fo
 > no default value, mandatory setting when used
 
 ### Arrival Runway as Departure Runway
-When arrival runways can be used as departure runway even if only active as arrival runway. This setting is only available in combination with areas.
+When arrival runways can be used as departure runway even if only active as arrival runway. This setting is only available in combination with areas. **This setting need to be defined within the area setting!** To use is for the entire airport, an area can be defined covering the complete airport.
 
 `"arrAsDep": true`
 
