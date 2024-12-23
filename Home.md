@@ -41,3 +41,10 @@ A flight will be deleted from the counter when reaching 50 KTS during take-off r
 
 ## SID TagItem
 The vSID TagItem "SID" can be used in lists and tags. For all airborn aircraft with no SID set (no SID/RWY in the flightplan) only the first waypoint is displayed as it is not confirmed which SID is used.
+
+## Landing clearance flag
+The vSID TagItem "CLRF" can be used to display a given landing clearance. The corresponding function is "vSID CTL". This function can be used on any other items via the tag editor (e.g. the displayed altitude).
+The setting of the cleared to land flag is synchronized between controllers. If no clearance was issued a two step warning will be displayed depending on distance and altitude AGL. These values can be configured in the main config.
+
+If an aircraft has to go around the landing clearance will be revoked and the display of warnings suppressed. This is reset once the aircraft is above the warning altitude.
+A go-around is assumed if the aircraft starts to climb again (a small error margin is added for cases where the aircraft might be unstable)
