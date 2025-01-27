@@ -8,13 +8,13 @@ Simply load the plugin via the euroscope "Plug-ins Dialog". To enable synchroniz
 Windows runtime Version V14.38.33135 (https://aka.ms/vs/17/release/vc_redist.x86.exe - released FEB 2024) or later recommended!
 
 ## SID Assignment
-vSID is an Euroscope plugin designed to assign runways, standard instrument departures (SIDs) and initial climbs to departing traffic, based on a variaty of conditions.
+vSID is an Euroscope plugin designed to assign runways, standard instrument departures (SIDs and departure transitions) and initial climbs to departing traffic, based on a variaty of conditions.
 
 SIDs will be assigned based on prefered runways, location at the airport, times, wake turbulence categories, enginetype, MTOW, custom rules to turn on/off and much more. The plugin configuration is designed to keep it as flexible as possible to enable the usage at (almost) every airport.
 
 The current version of the SID (number) is loaded from the ese-file, so it is easy to keep the data up to date once configured.
 
-The additional Euroscope menus for the runway, SID and initial climb selection are designed to show the available data only.
+The additional Euroscope menus for the runway, SID and initial climb selection are designed to show the available data for the selected flight only.
 
 Customizable colors for the different items enable additional information for the controller (e.g. deviation from the default assignment, "climb via SID" instruction, etc.).
 
