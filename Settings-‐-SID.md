@@ -5,12 +5,12 @@ Initially the restrictions per designator are checked. If a designator mets all 
 
 Settings are in "key:value" pairs. If no setting is set in config the plugin falls back to the default value.
 
-## Designator
-SID designator used to create the SID name.
+## Runway (mandatory)
+Corresponding runway for the SID designator. If a designator is used for multiple runways, they can be specified here as well. The first active runway will be assigned. 
 
-`"designator": "F"` 
+`"rwy": "26L",` `"rwy": "07C,07R",` 
 
-> default: ""
+**The runway always has to be included!**
 
 ## Waypoint
 If the last waypoint of the SID deviates of the waypoint/name used in the SID name (the one used in the setting above), it need to specified here to match the correct SID. 
@@ -21,14 +21,8 @@ If the last waypoint of the SID deviates of the waypoint/name used in the SID na
 
 > default: ""
 
-## Runway
-Corresponding runway for the SID designator. If a designator is used for multiple runways, they can be specified here as well. The first active runway will be assigned. 
 
-`"rwy": "26L",` `"rwy": "07C,07R",` 
-
-> default: ""
-
-## Priority (mandatory)
+## Priority
 SIDs are assigned based on the priority (1 - 98). If all restrictions are met, the SID with the highest priority will be assigned. 
 
 SIDs with **prio 99** (lowest prio, e.g. if a designator will not be assigned generally) and **prio 0** (highest prio, e.g. if a designator should be deactived with a rule/area) will never be assigned automatically and need to be selected manually. 
@@ -46,7 +40,7 @@ Initial climb in feet.
 
 > default value: 0 | no initial climb will be displayed or set by the plugin
 
-## Climb via SID | Altitude Highlight
+## Climb via SID
 SID has specific altitude or speed restrictions that requires a special phraseology. Initial climb is colored (see general settings) based on this setting. It could also be used for anything that need special attention if there is not such a difference for the phraseology in other countries.
 
 `"climbvia": false`
@@ -173,17 +167,19 @@ Used if there is a specific SID assignment for low visibility operations. When t
 > available settings: 1 (on) | 0 (off) | -1 (disabled) <br> default value: -1 (disabled)
 
 ## Active Arrival/Departure Runways
-Used if a SID is only used during specific runway configurations.
+Used if a SID is only used for specific runway configurations.
 
-`"actArrRwy": {"all": "07L,07R"},` <br>
-`"actArrRwy": {"any": "07L,07R"},` <br>
-`"actDepRwy": {"all": "07L,07R"},` <br>
-`"actDepRwy": {"any": "07L,07R"},` <br>
+`"actArrRwy": {"allow": {"any": "07L,07R"}},` <br>
+`"actDepRwy": {"deny": {"all": "07L,07R"}},` <br>
 
 > default: {}
 
 ALL = All specified runways need to be active. <br>
-ANY = At least one of the specified runways need to be active.
+ANY = At least one of the specified runways need to be active.  <br>
+ALLOW = Runway must be active.  <br>
+DENY = Runway must **not** be active.
+
+This setting only applies for the airport where the config is used for, not any other airport around. If the SIDs are depending on the runway config at an other airport, a custom rule should be used!
 
 ## Time Settings
 For SIDs only available during specific times (e.g. noise abatement SIDs during night).
@@ -191,3 +187,7 @@ For SIDs only available during specific times (e.g. noise abatement SIDs during 
 `"timeFrom": 22,` <br> `"timeTo": 06,`
 
 > available settings: 0-24 (24h clock) | -1 (disabled) <br> default: -1 (disabled)
+
+## Departure Transitions
+
+## SID and Climb Highlight
