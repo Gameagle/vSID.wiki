@@ -189,5 +189,22 @@ For SIDs only available during specific times (e.g. noise abatement SIDs during 
 > available settings: 0-24 (24h clock) | -1 (disabled) <br> default: -1 (disabled)
 
 ## Departure Transitions
+This setting should be used when a SID is followed by a departure transition to the first waypoint in the flightplan (used e.g. at LIMC, LIRF). 
+
+`"trans": {"waypoint": "designator", "waypoint2": "designator"}`
+
+Transitions can only be set up in combination with a SID like all other settings. All restrictions that are valid for the Transition need to be defined via the SID as usual. In that case it's likely that a SID need to be defined more than once to cover all assingment rules. 
+
+Please check the examples for more details.
+
+Within the .ese file all SIDs and Transitions need to be defined as single SID! Based on the config file, vSID is aware of what is a Transitions and what is the SID. 
+
+vSID will define the combination of SID and Transition within the flightplan the following way: SIDxTransition.
+
+To display/draw the route correct on Euroscope (.sct file), it is recommended to additionally combine SID and Transition as discribed above (with GNG use the "procedure combiner").
 
 ## SID and Climb Highlight
+If required the SID as well as the initial climb can be highlighted. This setting might be usefull to remind the controller on special conditions for a SID/altitude.
+
+`"clmbHighlight": true` <br>
+`"sidHighlight": true'
