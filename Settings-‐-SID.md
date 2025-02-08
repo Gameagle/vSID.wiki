@@ -1,9 +1,16 @@
 A SID designator can be defined multiple times with different settings. This option enables a lot of possibilities to have a working setup for almost every special case at the airport. A sequential number per SID waypoint is always required as "key" due to the .json format (see example).
 
-## How the plugin is working
+# How the plugin is working
 Initially the restrictions per designator are checked. If a designator mets all conditions, it is internally stored. If not, the designator will be ignored. After that the designator with the highest priority is choosen as assigned SID. If later another designator with a lower priority is found it is the new internally stored one.
 
 Settings are in "key:value" pairs. If no setting is set in config the plugin falls back to the default value.
+
+# Settings Level
+There are different "settings level" where the settings can be placed. SID settings on **Airport Level** are the highest level and used for every SID at the airport (e.g. for the initial climb). This is followed by the **Waypoint Level**, **Designator Level** and **ID Level**. All settings (except runway and priority) can be used on every level.
+
+Settings on a lower level will overwrite the level above. 
+
+# SID Settings
 
 ## Runway (mandatory)
 Corresponding runway for the SID designator. If a designator is used for multiple runways, they can be specified here as well. The first active runway will be assigned. 
@@ -207,4 +214,4 @@ To display/draw the route correct on Euroscope (.sct file), it is recommended to
 If required the SID as well as the initial climb can be highlighted. This setting might be usefull to remind the controller on special conditions for a SID/altitude.
 
 `"clmbHighlight": true` <br>
-`"sidHighlight": true'
+`"sidHighlight": true`
