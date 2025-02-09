@@ -6,7 +6,7 @@ Initially the restrictions per designator are checked. If a designator mets all 
 Settings are in "key:value" pairs. If no setting is set in config the plugin falls back to the default value.
 
 # Settings Level
-There are different "settings level" where the settings can be placed. SID settings on **Airport Level** are the highest level and used for every SID at the airport (e.g. for the initial climb). This is followed by the **Waypoint Level**, **Designator Level** and **ID Level**. All settings (except runway and priority) can be used on every level.
+There are different "settings level" where the settings can be placed. SID settings on **Airport Level** are the highest level and used for every SID at the airport (e.g. for the initial climb). This is followed by the **Waypoint Level**, **Designator Level** and **ID Level**. All settings (except the runway) can be used on every level.
 
 Settings on a lower level will overwrite the level above. 
 
@@ -30,6 +30,8 @@ Settings on a lower level will overwrite the level above.
 
 **ID:** Numbers 1, 2, ... when a SID has to be defined multiple times with different conditions.
 
+The ID level with the runway is always required for a SID to be assigned.
+
 # SID Settings
 
 ## Runway (mandatory)
@@ -37,7 +39,7 @@ Corresponding runway for the SID designator. If a designator is used for multipl
 
 `"rwy": "26L",` `"rwy": "07C,07R",` 
 
-**The runway always has to be included!**
+**The runway always has to be included on ID level!**
 
 ## Waypoint
 If the last waypoint of the SID deviates of the waypoint/name used in the SID name (the one used in the setting above), it need to specified here to match the correct SID. 
