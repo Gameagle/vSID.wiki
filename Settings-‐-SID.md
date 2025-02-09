@@ -10,6 +10,26 @@ There are different "settings level" where the settings can be placed. SID setti
 
 Settings on a lower level will overwrite the level above. 
 
+```json
+{
+    "ICAO": {
+        "sids": {
+            "SID_WAYPOINT/FULL_SID_NAME": {
+                "SID_DESIGNATOR":{
+			"ID": {
+                    }
+                }
+            }
+        }
+    }
+}
+```
+**Waypoint:** last waypoint of the SID (first waypoint to be filed) or full SID if not in the default SID scheme (waypoint - number - designator). 
+
+**Designator:** SID designator. If no designator available (e.g. for military SIDs) numbers 1, 2, ... need to be used and the full SID name need to be defined as waypoint.
+
+**ID:** Numbers 1, 2, ... when a SID has to be defined multiple times with different conditions.
+
 # SID Settings
 
 ## Runway (mandatory)
