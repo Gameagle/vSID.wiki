@@ -36,6 +36,12 @@ Maximum initial climb to select in the climb menu.
 
 `"maxInitialClimb": 7000`
 
+> default: {}
+
+This item is designed to have a maximum altitude for the climb menu. This setting does not need to match with the actual maximum initial climb available for the SIDs.
+
+When you have initial climbs "by ATC" make sure to select the highest possible climb assigned with the clearance here.
+
 ## Custom Rules
 All custom rules need to be defined initially in the airport settings. A name (can be choosen freely) and and the initial state (on = true/off = false) is required.
 
