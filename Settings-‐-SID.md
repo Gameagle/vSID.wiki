@@ -50,6 +50,7 @@ If the last waypoint of the SID deviates of the waypoint/name used in the SID na
 
 > default: ""
 
+This setting is designed for SIDs where the first filed waypoint does not match the SIDs last waypoint name (e.g. german military SIDs "NL123" that ends at waypoint "ABCDE", when a SID should not be flown to the end or with multiple transitions at the end of the SID). **When the first filed waypoint matches any SID waypoint in the config, this setting can not be used to assign a different SID!**
 
 ## Priority
 SIDs are assigned based on the priority (1 - 98). If all restrictions are met, the SID with the highest priority will be assigned. 
