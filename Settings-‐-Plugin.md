@@ -1,8 +1,7 @@
-# Example file
+# Example File
 > **configured paths are relative to the .dll path**
 
-### Optional values
-* "grp" - defaults to the path next to the .dll
+## Request and Landingclearance Values
 * "requests"
   * caution defaults to 2 (minutes)
   * warning defaults to 5 (minutes)
@@ -11,6 +10,8 @@
   * distWarning defaults to 2.0 (miles from airport)
   * altCaution defaults to 1500 (feet AGL - depends on set airport elevation in airport config)
   * altWarning defaults to 500 (feet AGL - depends on set airport elevation in airport config)
+
+## Plugin Config
 
 ```json
 {
