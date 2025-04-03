@@ -23,8 +23,12 @@ The advanced Auto-Mode provides an easy usage from Delivery up to Center for top
 ## Assigned Squawk
 Next to the SID assignment, the plugin also offers a TagItem to show the assigned squawk. The squawk will be highlighted if not set correctly.
 
+Caution: as "1234" is the PMDG default squawk, this squawk will not be displayed when set to "force" the controller to assign a new one.
+
 ## Requests
 vSID also offers a function to track requests for startup, pushback, taxi and departure (including timer). This requests will be syncronised with online ATC stations. 
+
+Active requests are shown next to the vSMR/Groundradar radar target. This indication can be disabled in the plugin config. Config must include the info if using vSMR or Groundradar plugin. 
 
 The own active requests, ground status and clearance received flags can be synchronized with a new controller with the following command:
 
@@ -44,7 +48,16 @@ The vSID TagItem "SID" can be used in lists and tags. For all airborn aircraft w
 
 ## Landing clearance flag
 The vSID TagItem "CLRF" can be used to display a given landing clearance. The corresponding function is "vSID CTL". This function can be used on any other items via the tag editor (e.g. the displayed altitude).
+
 The setting of the cleared to land flag is synchronized between controllers. If no clearance was issued a two step warning will be displayed depending on distance and altitude AGL. These values can be configured in the main config.
 
 If an aircraft has to go around the landing clearance will be revoked and the display of warnings suppressed. This is reset once the aircraft is above the warning altitude.
+
 A go-around is assumed if the aircraft starts to climb again (a small error margin is added for cases where the aircraft might be unstable)
+
+## Pushback Indicator
+An arrow next to the vSMR/Groundradar radar target will indicate that an outbound has pushback approval. The indicator is only shown with Euroscope ground status "pushback" active. 
+
+The arrow will **not** show any cleared or actual aircraft facing!
+
+This feature can be disabled in the plugin config. Config must include the info if using vSMR or Groundradar plugin.
