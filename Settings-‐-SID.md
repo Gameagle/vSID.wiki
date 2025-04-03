@@ -119,6 +119,14 @@ If the SID should be used for a specific enginetype only.
 
 > available settings: J (jet), T (turbo-prop), P (piston) <br> default: ""
 
+## Wing Type
+Wing type to differentiate between e.g. helis and fixed wing aircraft (landplane). Euroscope definitions are used.
+
+`"wingType": "H"`
+
+> available settings: H (heli), L (landplane), S (seaplane), A (amphibian), G (gyrocopter), T (tilt-wing) <br> 
+default value: L 
+
 ## Amount of Engines
 If the SID should be used for a specific amount of engines only (e.g. 2 or 3 engined heavies).
 
