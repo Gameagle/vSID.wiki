@@ -7,8 +7,6 @@ Simply load the plugin via the euroscope "Plug-ins Dialog". To enable synchroniz
 
 Windows runtime Version V14.38.33135 (https://aka.ms/vs/17/release/vc_redist.x86.exe - released FEB 2024) or later recommended!
 
-**Euroscope Correlation Mode (General Settings) need to be set to "Easy-Mode" that vSID will work correctly.**
-
 ## SID Assignment
 vSID is an Euroscope plugin designed to assign runways, standard instrument departures (SIDs and departure transitions) and initial climbs to departing traffic, based on a variaty of conditions.
 
@@ -20,15 +18,17 @@ The additional Euroscope menus for the runway, SID and initial climb selection a
 
 Customizable colors for the different items enable additional information for the controller (e.g. deviation from the default assignment, "climb via SID" instruction, etc.).
 
-The advanced Auto-Mode provides an easy usage from Delivery up to Center for top-down service. The plugin ensures that the SID is set in the flightplan and synchronized with all controllers, independant of the individual runway configuration. 
+The advanced Auto-Mode provides an easy usage from Delivery up to Center for top-down service. The plugin ensures that the SID is set in the flightplan and synchronized with all controllers, independent of the individual runway configuration. 
 
 ## Assigned Squawk
 Next to the SID assignment, the plugin also offers a TagItem to show the assigned squawk. The squawk will be highlighted if not set correctly.
 
 Caution: as "1234" is the PMDG default squawk, this squawk will not be displayed when set to "force" the controller to assign a new one.
 
+vSID will auto assign squawks in the manual mode when the CCAMS or Topsky (default) plugin is used. Additionally an "one-click" Topsky squawk assign TagItem is available.
+
 ## Requests
-vSID also offers a function to track requests for startup, pushback, taxi and departure (including timer). This requests will be syncronised with online ATC stations. 
+vSID also offers a function to track requests for startup, pushback, taxi and departure (including timer). This requests will be synchronized with online ATC stations. 
 
 Active requests are shown next to the vSMR/Groundradar radar target. This indication can be disabled in the plugin config. Config must include the info if using vSMR or Groundradar plugin. 
 
@@ -36,7 +36,7 @@ The own active requests, ground status and clearance received flags can be synch
 
 **Command:** ".vsid sync" 
 
-The new station do not need to do anything to receive the synchronisation.
+The new station do not need to do anything to receive the synchronization.
 
 ## Start-Up Counter
 The startup counter counts all active startup approvals with status startup, pushback, taxi, departure, (lineup). 
@@ -46,7 +46,7 @@ The startup counter counts all active startup approvals with status startup, pus
 A flight will be deleted from the counter when reaching 50 KTS during take-off run. 
 
 ## SID TagItem
-The vSID TagItem "SID" can be used in lists and tags. For all airborn aircraft with no SID set (no SID/RWY in the flightplan) only the first waypoint is displayed as it is not confirmed which SID is used.
+The vSID TagItem "SID" can be used in lists and tags. For all airborne aircraft with no SID set (no SID/RWY in the flightplan) only the first waypoint is displayed as it is not confirmed which SID is used.
 
 ## Landing clearance flag
 The vSID TagItem "CLRF" can be used to display a given landing clearance. The corresponding function is "vSID CTL". This function can be used on any other items via the tag editor (e.g. the displayed altitude).
@@ -63,3 +63,8 @@ An arrow next to the vSMR/Groundradar radar target will indicate that an outboun
 The arrow will **not** show any cleared or actual aircraft facing!
 
 This feature can be disabled in the plugin config. Config must include the info if using vSMR or Groundradar plugin.
+
+## Departure Intersection
+Selected departure intersections can be displayed as TagItem or next to the radar target (optional). There are to colors available to differentiate between "able for bot not assigned" and "assigned". 
+
+Predefined intersections can be set via an empty scratchpad with active groundstatus taxi with a "+" (assigned), e.g. "+L1" or a "-" (able for), e.g. "-L6". It is not possible to assign custom intersections or use the scratchpad for assignment when it is used for some remarks already.
