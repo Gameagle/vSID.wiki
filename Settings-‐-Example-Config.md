@@ -8,6 +8,7 @@ This example includes all available vSID settings with example values.
         "transAlt": 5000,
         "maxInitialClimb": 7000,
         "customRules": {"rule1": false},
+        "intersections": {"18": "L1,L3,L4,L5,L6,L9,M6,M8,M10"}
         "timeMode": true,
         "timezone": "Europe/Berlin",
         "sids": {
