@@ -12,7 +12,7 @@
   * altWarning defaults to 500 (feet AGL - depends on set airport elevation in airport config)
 
 ## Request + Pushback Indicator
-It is only possible to use this feature with vSMR or Groundradar Plugin. To show the requests and the pushback indicator the follwoing settings are required:
+It is only possible to use this feature with vSMR or Groundradar Plugin. To show the requests and the pushback indicator the following settings are required:
 
 **Groundradar Plugin:**
 >"showPbIndicatorOn": "Ground Radar display" <br>
@@ -51,7 +51,11 @@ It is only possible to use this feature with vSMR or Groundradar Plugin. To show
         "clrfCaution": {"r": 250,"g": 160,"b": 0},
         "clrfWarning": {"r": 200,"g": 10,"b": 10},
         "pbIndicator": {"r": 0, "g": 255, "b": 0},
-	"reqIndicator": {"r": 255,"g": 120,"b": 30}
+        "reqIndicator": {"r": 255,"g": 120,"b": 30},
+        "intsecSet": {"r": 0, "g": 255, "b": 0},
+        "intsecAble": {"r": 255, "g": 255, "b": 255},
+        "intsecSetIndicator": {"r": 0, "g": 255, "b": 0},
+        "intsecAbleIndicator": {"r": 255, "g": 255, "b": 255}
     },
     "requests": {"caution": 2, "warning": 5},
     "clrf": {
@@ -63,8 +67,13 @@ It is only possible to use this feature with vSMR or Groundradar Plugin. To show
     "display": {
         "showPbIndicatorOn": "Ground Radar display",
         "enablePbIndicator": true,
-	"showRequestOn": "Ground Radar display",
-        "enableRequest":  true
-    }
+        "showRequestOn": "Ground Radar display",
+        "enableRequest":  true,
+        "indicatorRefOffset": 20,
+        "indicatorRefZoom": 417,
+        "indicatorRefDiagPx": 2144.40,
+        "indicatorShowBelowZoom": 600
+    },
+    "preferTopsky": true
 }
 ```
