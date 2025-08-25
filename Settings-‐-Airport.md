@@ -51,6 +51,11 @@ All custom rules need to be defined initially in the airport settings. A name (c
 
 Example: When the restricted area (TRA/EDR) Allgäu (ALG) is active, the SID via waypoint ALG should not be assigned automatically.
 
+## Departure Intersections
+Departure intersections can be defined per runway to be selected within the intersection menu. They **limited to three characters**!
+
+`"intersections": {"25C": "L1,L3,L4,L5,L6,L9,M6,M8,M10"}`
+
 ## Time Mode
 It can be defined if the time mode for this airport is on or off by default. 
 
@@ -65,7 +70,7 @@ As all times are defined in local times, the airport time zone need to be define
 Official TZ identifier can be found on [Wikipedia](https://en.wikipedia.org/wiki/List_of_tz_database_time_zones). 
 
 ## Radar Vectored SID
-Radar Vectored SIDs ("xxxxxRV") can be disabled within the SID menu when not used at an airport or FIR/vACC.
+Radar Vectored SIDs ("xxxxxRV") can be disabled within the SID menu when not used at an airport or FIR/vACC. This feature is only for custom radar vectored SIDs and should **not be used when published vectored SIDs are available!** Published SIDs with radar vectored parts need to be defined as any other SID.
 
 `"enableRVSids": false`
 
