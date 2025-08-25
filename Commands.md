@@ -49,17 +49,19 @@ Shuts down auto mode for all active airports
 
 > .vsid area [icao] [areaname]
 
+Activates the specific area at an airport.
+
 ## Debug
 
-If you're interested in debug messages the following command can be used
+If you're interested in debug messages via the console the following command can be used. 
 
 > .vsid debug
 
-Activates ALL debug messages and opens/closes the debugging console
+Activates ALL debug messages and opens/closes the debugging console. **Caution:** console has to be closed via the command, do not use the "X" as this will also close Euroscope!
 
 > .vsid debug all | sid | rwy | atc
 
-Opens the debugging console if not already open and switches to the specified debugging "area"
+Opens the debugging console if not already open and switches to the specified debugging "area".
 
 sid: Messages for sid evaluation
 
@@ -70,3 +72,16 @@ atc: Messages on atc updates and if a controller is ignored, set for an active a
 > .vsid request
 
 Will display all open requests stored by the plugin.
+
+## Config setup
+To reload an airport config open the runway setup dialog and close it with "ok".
+
+> .vsid reload
+
+Reloads the vsid main config. 
+
+> .vsid zoom
+
+> .vsid screen nm
+
+> .vsid screen diagonal
