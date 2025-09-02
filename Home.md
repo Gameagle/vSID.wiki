@@ -25,7 +25,7 @@ Next to the SID assignment, the plugin also offers a TagItem to show the assigne
 
 Caution: as "1234" is the PMDG default squawk, this squawk will not be displayed when set to "force" the controller to assign a new one.
 
-vSID will auto assign squawks in the manual mode when the CCAMS or Topsky (default) plugin is used. Additionally an "one-click" Topsky squawk assign TagItem is available.
+vSID will auto assign squawks in the manual mode when the CCAMS or Topsky (default) plugin is used. Additionally an "one-click" Topsky squawk assign TagItem is available. (Both CCAMS and TopSky have a "cooldown" period for setting new squawks. In the case of TopSky it is e.g. 2 seconds between each squawk assignement)
 
 ## Requests
 vSID also offers a function to track requests for startup, pushback, taxi and departure (including timer). This requests will be synchronized with online ATC stations. 
@@ -65,6 +65,6 @@ The arrow will **not** show any cleared or actual aircraft facing!
 This feature can be disabled in the plugin config. Config must include the info if using vSMR or Groundradar plugin.
 
 ## Departure Intersection
-Selected departure intersections can be displayed as TagItem or next to the radar target (optional). There are to colors available to differentiate between "able for bot not assigned" and "assigned". 
+Selected departure intersections can be displayed as TagItem or next to the radar target (optional). There are to colors available two differentiate between "able for bot not assigned" and "assigned". 
 
-Predefined intersections can be set via an empty scratchpad with active groundstatus taxi with a "+" (assigned), e.g. "+L1" or a "-" (able for), e.g. "-L6". It is not possible to assign custom intersections or use the scratchpad for assignment when it is used for some remarks already.
+Predefined intersections can be set via an empty scratchpad with active groundstatus taxi with a "+" (assigned), e.g. "+L1" or a "-" (able for), e.g. "-L6". It is not possible to assign custom intersections like this (because it is unknown if the text is an actual intersection) or use the scratchpad for assignment when it is used for some remarks already (you could e.g. cut already set remarks with default windows controls and add them back in after you set the intersection via default windows insert controls).
