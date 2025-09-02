@@ -11,16 +11,37 @@
   * altCaution defaults to 1500 (feet AGL - depends on set airport elevation in airport config)
   * altWarning defaults to 500 (feet AGL - depends on set airport elevation in airport config)
 
-## Request + Pushback Indicator
-It is only possible to use this feature with vSMR or Groundradar Plugin. To show the requests and the pushback indicator the following settings are required:
+## Request, Pushback + Intersection Indicator
+This feature is tested with vSMR or Groundradar Plugin (it is set to work on any already available radar screens which can be seen when opening the plugins dialog in Euroscope - draw on types section). To show the requests, the pushback or the intersection indicator the following settings are required:
 
 **Groundradar Plugin:**
 >"showPbIndicatorOn": "Ground Radar display" <br>
-"showRequestOn": "Ground Radar display"
+"showRequestOn": "Ground Radar display" <br>
+"showIntIndicatorOn": "Ground Radar display"
 
 **vSMR Plugin:**
 >"showPbIndicatorOn": "vSMR display" <br>
-"showRequestOn": "vSMR display"
+"showRequestOn": "vSMR display" <br>
+"showIntIndicatorOn": "vSMR display"
+
+## Indicator reference values
+The reference values are used to calculate further indicator positioning on the radar screens. For the "default view" you can zoom your Euroscope view to your best liking as a starting point for the configuration. You can then use the values below to "save" the view you selected. You can reposition the indicator with "indicatorRefOffset" and reload the main config with ".vsid reload" to see the changes. When you change your zoom level or screen size (e.g. use Euroscope on only half of your monitor) you should adapt the other config values as well. Dynamic indicator position is (as of now) done on the y-axis.
+
+> "indicatorRefOffset": 20
+
+Sets the offset of the indicator from the radar targets position in pixels (as of now all dynamic positioning is done on the y-axis)
+
+> "indicatorRefZoom": 417
+
+Sets the reference zoom (see your current zoom level with ".vsid display config")
+
+> "indicatorRefDiagPx": 2144.40
+
+Sets the reference radar screen diagonal in pixels (not the actual monitor diagonal, but the Euroscope area without any menus or chat area - see your current diagonal with ".vsid display config"). You can round the number to two decimal places if you like.
+
+> "indicatorShowBelowZoom": 600
+
+Sets the zoom level below (and equal) which the indicators are shown. If the zoom level is greater the indicators will not be displayed anymore (see your current zoom level with ".vsid display config")
 
 ## Plugin Config
 
@@ -69,6 +90,8 @@ It is only possible to use this feature with vSMR or Groundradar Plugin. To show
         "enablePbIndicator": true,
         "showRequestOn": "Ground Radar display",
         "enableRequest":  true,
+        "showIntIndicatorOn": "Ground Radar display",
+        "enableIntIndicator": true,
         "indicatorRefOffset": 20,
         "indicatorRefZoom": 417,
         "indicatorRefDiagPx": 2144.40,
