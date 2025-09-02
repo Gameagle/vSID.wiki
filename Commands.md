@@ -59,7 +59,7 @@ If you're interested in debug messages via the console the following command can
 
 Activates ALL debug messages and opens/closes the debugging console. **Caution:** console has to be closed via the command, do not use the "X" as this will also close Euroscope!
 
-> .vsid debug all | sid | rwy | atc
+> .vsid debug all | sid | rwy | atc | conf | req | menu
 
 Opens the debugging console if not already open and switches to the specified debugging "area".
 
@@ -69,9 +69,18 @@ rwy: Messages on why a rwy is marked as set by ATC in the rwy tagItem
 
 atc: Messages on atc updates and if a controller is ignored, set for an active airport or skipped (observer, invalid freq. etc.)
 
-> .vsid request
+conf: Messages during config loading and evaluation
 
-Will display all open requests stored by the plugin.
+req: Messages regarding request handling
+
+menu: Messages regarding management of menus (creation, opening, closing)
+
+> .vsid req [icao] (reset) (queue)
+
+Prints requests to the chat area. [icao] is a mandatory parameter as requests are only listed for specified airports.
+(reset) and (queue) are both optional parameters. If only (reset) is used all request lists are cleared. If (reset) is used with (queue) only this queue is cleared (available queues: clearance, startup, rwy startup, pushback, taxi, departure, vfr).
+
+Example: .vsid req eddf reset startup (uses all possible parameters - would clear all startup requests in EDDF)
 
 ## Config setup
 To reload an airport config open the runway setup dialog and close it with "ok".
@@ -80,8 +89,6 @@ To reload an airport config open the runway setup dialog and close it with "ok".
 
 Reloads the vsid main config. 
 
-> .vsid zoom
+> .vsid display config
 
-> .vsid screen nm
-
-> .vsid screen diagonal
+Shows current values needed for dynamic label positioning in the main config (Zoom-Level and radar screen diagonal in pixels)
