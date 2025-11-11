@@ -31,13 +31,9 @@ The reference values are used to calculate further indicator positioning on the 
 
 Sets the offset of the indicator from the radar targets position in pixels (as of now all dynamic positioning is done on the y-axis)
 
-> "indicatorRefZoom": 417
+> "indicatorZoomScale": 0.5,
 
-Sets the reference zoom (see your current zoom level with ".vsid display config")
-
-> "indicatorRefDiagPx": 2144.40
-
-Sets the reference radar screen diagonal in pixels (not the actual monitor diagonal, but the Euroscope area without any menus or chat area - see your current diagonal with ".vsid display config"). You can round the number to two decimal places if you like.
+Sets the scale of the zoom calculation. zoomScale values: 0 - constant offset pixel gap, smaller (positive) values reduce the scaling effect (less extreme), larger (positive) values have a more extreme effect. Negative values flip the effect (further away on zoom out compared to closer on zoom out)
 
 > "indicatorShowBelowZoom": 600
 
@@ -93,8 +89,7 @@ Sets the zoom level below (and equal) which the indicators are shown. If the zoo
         "showIntIndicatorOn": "Ground Radar display",
         "enableIntIndicator": true,
         "indicatorRefOffset": 20,
-        "indicatorRefZoom": 417,
-        "indicatorRefDiagPx": 2144.40,
+        "indicatorZoomScale": 0.5,
         "indicatorShowBelowZoom": 600
     },
     "preferTopsky": true
