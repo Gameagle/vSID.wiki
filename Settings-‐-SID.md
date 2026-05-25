@@ -55,7 +55,7 @@ This setting is designed for SIDs where the first filed waypoint does not match 
 ## Priority
 SIDs are assigned based on the priority (1 - 98). If all restrictions are met, the SID with the highest priority will be assigned. 
 
-SIDs with **prio 99** (lowest prio, e.g. if a designator will not be assigned generally) and **prio 0** (highest prio, e.g. if a designator should be deactived with a rule/area) will never be assigned automatically and need to be selected manually. 
+SIDs with **prio 99** (lowest prio, e.g. if a designator will not be assigned generally) and **prio 0** (highest prio, e.g. if a waypoint/routing should be deactived with a rule/area, independent of runway/designator) will never be assigned automatically and need to be selected manually. When prio 0 is used, all flights via the waypoint will not get a SID assigned automatically! 
 
 It is possible to define the same prio multiple times. If there are no further restrictions that will lead to ignore a designator and there are multiple matches with the same prio, the first match found will be assigned.
 
